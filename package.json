@@ -1,0 +1,31 @@
+{
+  "name": "fde-skill-pack",
+  "version": "1.0.0",
+  "description": "FDE 前线交付技能包：把 ToB AI 交付流程标准化为 Agent 可消费的技能。方法论、问题发现、范围界定、价值框架、POC、洁净室集成、激活部署、多客户分诊、交付复盘、git 客户记忆与技术课纲。",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills/**",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

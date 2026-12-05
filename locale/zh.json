@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "FDE 前线交付技能包",
+    "description": "面向 AI Agent 的 FDE（前线部署工程师）交付技能：方法论、问题发现、范围界定、价值框架、POC、洁净室集成、激活部署、多客户分诊、交付复盘、git 承载的客户记忆与技术课纲。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

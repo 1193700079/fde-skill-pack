@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "FDE Skill Pack",
+    "description": "Forward-deployed engineering delivery skills for AI agents: methodology, discovery, scope, value framing, POC, clean-room integration, activation, multi-customer triage, retros, git-backed customer memory, and a technical curriculum.",
+    "detail": "docs/DETAIL.md"
+  }
+}

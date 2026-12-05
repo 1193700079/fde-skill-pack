@@ -1,0 +1,4 @@
+- insert:
+    - id: fde-skill-pack
+      name: 'fde-skill-pack'
+      config: {}
